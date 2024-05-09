@@ -2,56 +2,17 @@
 
 Welcome to the OpenPharm wiki!
 
-OpenPharm powers PharmacoNet's graphical user interface (GUI) for fully automated protein-based pharmacophore modeling and ultra-fast virtual screening with deep learning.
+OpenPharm is an Open-source GUI software of PharmacoNet for ***fully automated protein-based pharmacophore modeling*** and ***ultra-fast virtual screening***.
 
-Development and maintenance: Seonghwan Seo (Laboratory of Prof. Woo Yeon Kim, Department of Chemistry, KAIST)
+If you are a deep learning developer, please visit [PharmacoNet](https://github.com/SeonghwanSeo/PharmacoNet).
 
-If you use OpenPharm in your work, please cite: 
-
-> Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
-
-Paper: https://arxiv.org/abs/2310.00681
-
-Source Code: https://github.com/SeonghwanSeo/OpenPharm
-
+Development and Maintenance: Seonghwan Seo (Laboratory of Prof. Woo Yeon Kim, Department of Chemistry, KAIST)
 
 
 ## Manual
 
 - [English](https://github.com/SeonghwanSeo/OpenPharm/wiki/OpenPharm-Manual-ENG)
-- [Korean](https://github.com/SeonghwanSeo/OpenPharm/wiki/OpenPharm-Manual-ENG)
-
-
-
-
-## Install
-
-Download the source code from Github and install the required libraries through the Anaconda virtual environment.
-
-```bash
-# Install Project
-git clone https://github.com/SeonghwanSeo/OpenPharm
-cd OpenPharm
-
-# Install conda environment
-conda env create -f environment.yml
-conda activate openpharm
-python setup.py install
-```
-
-User can now run OpenPharm with the openpharm command as shown below.
-
-```bash
-conda activate openpharm  # (re-activate to load alias)
-openpharm
-```
-
-
-
-## Reference
-
-OpenPharm was developed utilizing PyTorch, NumPy, Numba, BioPython, OpenBabel, Open-Source PyMol, and PyQt5.
-
+- [Korean](https://github.com/SeonghwanSeo/OpenPharm/wiki/OpenPharm-Manual-KOR)
 
 
 ## Citation
@@ -63,6 +24,10 @@ If you use OpenPharm in your work, please cite:
 > Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
 
 
+
+## Reference
+
+OpenPharm was developed utilizing PyTorch, NumPy, Numba, BioPython, OpenBabel, Open-Source PyMol, and PyQt5.
 
 
 ## Copyright
