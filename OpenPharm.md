@@ -1,8 +1,6 @@
-# OpenPharm Manual (English)
+<img src="images/logo.png" alt="OpenPharm Logo" height="200">
 
 Welcome to the OpenPharm wiki!
-
-<img src="images/logo.png" alt="OpenPharm Logo" height="200">
 
 OpenPharm powers PharmacoNet's graphical user interface for fully automated protein-based pharmacophore modeling and ultra-fast virtual screening with deep learning.
 
