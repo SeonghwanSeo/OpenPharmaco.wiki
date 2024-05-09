@@ -18,8 +18,9 @@ Source Code: https://github.com/SeonghwanSeo/OpenPharm
 
 ## Manual
 
-- [English](wiki/Manuals/OpenPharm-Manual-ENG)
-- [Korean](wiki/Manuals/OpenPharm-Manual-KOR)
+- [English](https://github.com/SeonghwanSeo/OpenPharm/wiki/OpenPharm-Manual-ENG)
+- [Korean](https://github.com/SeonghwanSeo/OpenPharm/wiki/OpenPharm-Manual-ENG)
+
 
 
 
