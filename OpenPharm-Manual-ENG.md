@@ -182,7 +182,7 @@ OpenPharm was developed utilizing PyTorch, NumPy, Numba, BioPython, OpenBabel, O
 
 
 
-## 5.Citation
+## 5. Citation
 
 Paper: https://arxiv.org/abs/2310.00681
 
