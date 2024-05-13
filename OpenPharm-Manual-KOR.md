@@ -50,7 +50,7 @@ OpenPharm을 처음으로 실행시키면 초기 세팅 과정이 수행되며, 
 
 모든 다운로드를 마치면, 이후 실행에서는 약 2초 정도의 로딩 시간이 소요됩니다.
 
-<img src="images/2_init.png" alt="Initial Screen" height="400">
+<img src="images/2_init.png" alt="Initial Screen" height="600">
 
 ## 2. 단백질-기반 파마코포어 모델링 (Protein-based Pharmacophore Modeling)
 
@@ -64,15 +64,15 @@ OpenPharm은 RCSB로부터 단백질 파일을 다운받고, 자동으로 파싱
 
 Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 시각화할 수 있습니다.
 
-<img src="images/3_protein.png" alt="6OIM structure" height="400">
+<img src="images/3_protein.png" alt="6OIM structure" height="600">
 
 ### 2-2. 파마코포어 모델링
 
 왼쪽 테이블에서 원하는 결합 부위 리간드를 선택하고, `Modeling` 버튼을 눌러 단백질 기반 파마코포어 모델링을 수행합니다.
 
-<img src="images/4_modeling.png" alt="Pharmacophore Modeling" height="400">
+<img src="images/4_modeling.png" alt="Pharmacophore Modeling" height="600">
 
-<img src="images/5_model.png"  alt="Pharmacophore Model" height="400">
+<img src="images/5_model.png"  alt="Pharmacophore Model" height="600">
 
 ### 2-3. 파마코포어 모델 저장하기 (Ctrl-S/Cmd-S)
 
@@ -88,7 +88,7 @@ Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 �
 
 단백질 또는 파마코포어 모델을 닫고 새로운 작업을 하기 위해 `Clear` 버튼을 눌러 세션을 초기화합니다.
 
-<img src="images/6_clear.png"  alt="Clear" height="400">
+<img src="images/6_clear.png"  alt="Clear" height="600">
 
 
 
@@ -96,7 +96,7 @@ Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 �
 
 파마코포어 모델이 열려있는 상태에서 `Screening` 버튼을 눌러 스크리닝을 수행할 수 있습니다.
 
-<img src="images/7_screening_window.png"  alt="Screening Window" height="400">
+<img src="images/7_screening_window.png"  alt="Screening Window" height="600">
 
 ### 3-1. 화합물 라이브러리 불러오기
 
@@ -119,7 +119,7 @@ Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 �
 
 아래는 8개의 컨포머를 포함하는 1000개 화합물로 구성된 예제 라이브러리 (https://drive.google.com/file/d/1XCMv97WpfgEccR4xXTGep_PCMMJq3f7t/view?usp=share_link)을 열었을 때의 화면입니다.
 
-<img src="images/8_screening_open_library.png" height="400">
+<img src="images/8_screening_open_library.png" height="600">
 
 이 때, `Advanced` 버튼을 눌러 분자를 파싱하는 규칙을 파일명(`File Name`) 혹은 파일경로(`File Path`) 중 하나로 선택할 수 있습니다. (기본값: `File Name`)
 
@@ -127,7 +127,7 @@ Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 �
 
 아래는 파일 경로를 선택하였을 때의 화면입니다.
 
-<img src="images/9_screening_open_library_path.png" height="400">
+<img src="images/9_screening_open_library_path.png" height="600">
 
 ### 3-2. 가중치 설정
 
@@ -137,7 +137,7 @@ OpenPharm의 내장 프로그램인 PharmacoNet은 7개의 약리학적 특성�
 
 초기값으로 바꾸고 싶은 경우, `Reset All` 버튼을 누릅니다.
 
-<img src="images/10_screening_change_parameter.png" height="400">
+<img src="images/10_screening_change_parameter.png" height="600">
 
 ### 3-3. 가상 스크리닝 수행
 
@@ -147,9 +147,9 @@ OpenPharm은 시스템에 있는 CPU를 자동으로 인식하여 최대값을 �
 
 설정 후 `Run`  버튼을 누르면 스크리닝이 진행되고, 가장 높은 점수의 분자부터 나열됩니다.
 
-<img src="images/11_screening_running.png" height="400">
+<img src="images/11_screening_running.png" height="600">
 
-<img src="images/12_screening_result.png" height="400">
+<img src="images/12_screening_result.png" height="600">
 
 ### 3-4. 결과 저장
 
