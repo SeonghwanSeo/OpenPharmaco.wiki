@@ -8,6 +8,8 @@ If you are a deep learning developer, please visit [PharmacoNet](https://github.
 
 Development and Maintenance: Seonghwan Seo (Laboratory of Prof. Woo Yeon Kim, Department of Chemistry, KAIST)
 
+\* Tested on Microsoft Window and Mac OS X (Apple Silicon).
+
 
 ## Manual
 
