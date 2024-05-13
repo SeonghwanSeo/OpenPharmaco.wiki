@@ -14,7 +14,7 @@ cd OpenPharm
 # Install conda environment
 conda env create -f environment.yml
 conda activate openpharm
-python setup.py install
+pip install .
 ```
 
 ### 1-2. Launch
