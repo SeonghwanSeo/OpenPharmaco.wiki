@@ -1,17 +1,17 @@
-# PharmacoGUI Manual (English)
+# OpenPharmaco Manual (English)
 
-<img src="images/logo.png" alt="PharmacoGUI Logo" height="200">
+<img src="images/logo.png" alt="OpenPharmaco Logo" height="200">
 
-PharmacoGUI powers PharmacoNet's graphical user interface for fully automated protein-based pharmacophore modeling and ultra-fast virtual screening with deep learning.
+OpenPharmaco powers PharmacoNet's graphical user interface for fully automated protein-based pharmacophore modeling and ultra-fast virtual screening with deep learning.
 
 Development and maintenance: Seonghwan Seo (Laboratory of Prof. Woo Yeon Kim, Department of Chemistry, KAIST)
 
-If you use PharmacoGUI in your work, please cite: 
+If you use OpenPharmaco in your work, please cite: 
 > Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
 
 Paper: https://arxiv.org/abs/2310.00681
 
-Source Code: https://github.com/SeonghwanSeo/PharmacoGUI
+Source Code: https://github.com/SeonghwanSeo/OpenPharmaco
 
 Tested Environment: Microsoft Window, Mac OS X (Apple Silicon)
 
@@ -25,25 +25,25 @@ Download the source code from Github and install the required libraries through 
 
 ```bash
 # Install Project
-git clone https://github.com/SeonghwanSeo/PharmacoGUI
-cd PharmacoGUI
+git clone https://github.com/SeonghwanSeo/OpenPharmaco
+cd OpenPharmaco
 
 # Install conda environment
 conda env create -f environment.yml
-conda activate pmgui
+conda activate openph
 pip install .
 ```
 
 ### 1-2. Launch
 
-User can now run PharmacoGUI with the `pmgui` command as shown below.
+User can now run OpenPharmaco with the `openph` or `openpharmaco` command as shown below.
 
 ```bash
-conda activate pmgui  # (re-activate to load alias)
-pmgui
+conda activate openph  # (re-activate to load alias)
+openph
 ```
 
-The first time user run PharmacoGUI, it goes through an initial setup process and downloads the necessary files. (139 MB)
+The first time user run OpenPharmaco, it goes through an initial setup process and downloads the necessary files. (139 MB)
 
 <img src="images/1_gdrivedownload.png" alt="Google Drive Download" height="300" />
 
@@ -55,7 +55,7 @@ Once all downloads have finished, subsequent runs will take about seconds of loa
 
 ### 2-1. Specifying proteins and binding sites
 
-PharmacoGUI downloads protein files from RCSB, automatically parses them, and recognizes binding sites.
+OpenPharmaco downloads protein files from RCSB, automatically parses them, and recognizes binding sites.
 
 Enter the PDB code in `Enter RCSB PDB Code`.
 
@@ -137,8 +137,8 @@ Below is the screenshot when `File Path` is selected.
 
 ### 3-2. Parameter Setting
 
-PharmacoNet, a built-in program in PharmacoGUI, performs screening through parameters assigned to 7 pharmacophoric feature type.
-PharmacoGUI allows user to change the weighting for each type.
+PharmacoNet, a built-in program in OpenPharmaco, performs screening through parameters assigned to 7 pharmacophoric feature type.
+OpenPharmaco allows user to change the weighting for each type.
 
 User can change the value under `Parameter Setting` via mouse or keyboard, and it will be colored blue if it is set higher than the default, or red if it is set lower.
 
@@ -151,7 +151,7 @@ Clicking `Reset All` resets the parameters to the default setting.
 ### 3-3. Virtual screening
 
 Once everything is set up, set the number of CPU cores for multi-processing by changing the slide bar or number next to `CPUs`.
-PharmacoGUI automatically recognizes the maximum number of CPUs in system.
+OpenPharmaco automatically recognizes the maximum number of CPUs in system.
 
 Finally, click `Run` to start virtual screening.
 After screening, the molecules with the highest scores are listed first.
@@ -178,7 +178,7 @@ To run screening with different libraries or parameter settings, click `Clear` t
 
 ## 4. Reference
 
-PharmacoGUI was developed utilizing PyTorch, NumPy, Numba, BioPython, OpenBabel, Open-Source PyMol, and PyQt5.
+OpenPharmaco was developed utilizing PyTorch, NumPy, Numba, BioPython, OpenBabel, Open-Source PyMol, and PyQt5.
 
 
 
@@ -186,7 +186,7 @@ PharmacoGUI was developed utilizing PyTorch, NumPy, Numba, BioPython, OpenBabel,
 
 Paper: https://arxiv.org/abs/2310.00681
 
-If you use PharmacoGUI in your work, please cite: 
+If you use OpenPharmaco in your work, please cite: 
 
 > Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
 

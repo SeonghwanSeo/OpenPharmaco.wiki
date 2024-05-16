@@ -1,18 +1,18 @@
-# PharmacoGUI Manual (한글)
+# OpenPharmaco Manual (한글)
 
-<img src="images/logo.png" alt="PharmacoGUI Logo" height="200">
+<img src="images/logo.png" alt="OpenPharmaco Logo" height="200">
 
-PharmacoGUI은 딥러닝을 통해 완전히 자동화된 단백질 기반 파마코포어 모델링 및 초고속 가상 스크리닝을 수행하는 PharmacoNet의 그래픽 사용자 인터페이스를 지원합니다.
+OpenPharmaco은 딥러닝을 통해 완전히 자동화된 단백질 기반 파마코포어 모델링 및 초고속 가상 스크리닝을 수행하는 PharmacoNet의 그래픽 사용자 인터페이스를 지원합니다.
 
 개발 및 유지보수: 서성환 (카이스트 화학과 김우연 교수 연구실)
 
-PharmacoGUI을 사용하실 경우, 아래 논문을 인용해주세요:
+OpenPharmaco을 사용하실 경우, 아래 논문을 인용해주세요:
 
 > Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
 
 논문: https://arxiv.org/abs/2310.00681
 
-소스 코드: https://github.com/SeonghwanSeo/PharmacoGUI
+소스 코드: https://github.com/SeonghwanSeo/OpenPharmaco
 
 테스트 환경: Microsoft Window, Mac OS X (Apple Silicon)
 
@@ -26,25 +26,25 @@ Github으로부터 소스코드를 다운받은 뒤, Anaconda 가상환경을 �
 
 ```bash
 # Install Project
-git clone https://github.com/SeonghwanSeo/PharmacoGUI
-cd PharmacoGUI
+git clone https://github.com/SeonghwanSeo/OpenPharmaco
+cd OpenPharmaco
 
 # Install conda environment
 conda env create -f environment.yml
-conda activate pmgui
+conda activate openph
 pip install .
 ```
 
 ### 1-2. 실행
 
-이제 아래와 같이 `pmgui` 명령어를 통해 PharmacoGUI을 실행시킬 수 있습니다.
+이제 아래와 같이 `openph` 혹은 `openpharmaco` 명령어를 통해 OpenPharmaco을 실행시킬 수 있습니다.
 
 ```bash
-conda activate pmgui  # (re-activate to load alias)
-pmgui
+conda activate openph  # (re-activate to load alias)
+openph
 ```
 
-PharmacoGUI을 처음으로 실행시키면 초기 세팅 과정이 수행되며, 필요한 파일들을 다운받습니다. (139 MB)
+OpenPharmaco을 처음으로 실행시키면 초기 세팅 과정이 수행되며, 필요한 파일들을 다운받습니다. (139 MB)
 
 <img src="images/1_gdrivedownload.png" alt="Google Drive Download" height="300">
 
@@ -56,7 +56,7 @@ PharmacoGUI을 처음으로 실행시키면 초기 세팅 과정이 수행되며
 
 ### 2-1. 단백질 및 결합 부위 지정하기
 
-PharmacoGUI은 RCSB로부터 단백질 파일을 다운받고, 자동으로 파싱하여 결합부위를 인식합니다.
+OpenPharmaco은 RCSB로부터 단백질 파일을 다운받고, 자동으로 파싱하여 결합부위를 인식합니다.
 
 `Enter RCSB PDB Code`에 4자리 PDB Code을 입력하세요.
 
@@ -131,7 +131,7 @@ Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 �
 
 ### 3-2. 가중치 설정
 
-PharmacoGUI의 내장 프로그램인 PharmacoNet은 7개의 약리학적 특성에 할당되는 파라미터를 통해 스크리닝을 수행하며, PharmacoGUI을 통해 각 약리학적 특성에 대한 가중치를 변경할 수 있습니다.
+OpenPharmaco의 내장 프로그램인 PharmacoNet은 7개의 약리학적 특성에 할당되는 파라미터를 통해 스크리닝을 수행하며, OpenPharmaco을 통해 각 약리학적 특성에 대한 가중치를 변경할 수 있습니다.
 
 `Parameter Setting` 아래의 값을 마우스 또는 키보드를 통해 변경할 수 있으며, 기본값보다 높게 설정된 경우 파란색, 낮게 설정된 경우 빨간색으로 표시됩니다.
 
@@ -143,7 +143,7 @@ PharmacoGUI의 내장 프로그램인 PharmacoNet은 7개의 약리학적 특성
 
 모든 설정이 끝났으면, 사용할 CPU 코어의 개수를 `CPUs` 옆의 슬라이드 바 혹은 숫자를 변경하여 설정합니다.
 
-PharmacoGUI은 시스템에 있는 CPU를 자동으로 인식하여 최대값을 지정합니다.
+OpenPharmaco은 시스템에 있는 CPU를 자동으로 인식하여 최대값을 지정합니다.
 
 설정 후 `Run`  버튼을 누르면 스크리닝이 진행되고, 가장 높은 점수의 분자부터 나열됩니다.
 
@@ -165,7 +165,7 @@ PharmacoGUI은 시스템에 있는 CPU를 자동으로 인식하여 최대값을
 
 ## 4. 개발
 
-PharmacoGUI은 PyTorch, NumPy, Numba, BioPython, OpenBabel, Open-Source PyMol, PyQt5을 활용하여 개발되었습니다.
+OpenPharmaco은 PyTorch, NumPy, Numba, BioPython, OpenBabel, Open-Source PyMol, PyQt5을 활용하여 개발되었습니다.
 
 
 
@@ -173,7 +173,7 @@ PharmacoGUI은 PyTorch, NumPy, Numba, BioPython, OpenBabel, Open-Source PyMol, P
 
 논문: https://arxiv.org/abs/2310.00681
 
-PharmacoGUI을 사용하실 경우, 아래 논문을 인용해주세요:
+OpenPharmaco을 사용하실 경우, 아래 논문을 인용해주세요:
 
 > Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
 
