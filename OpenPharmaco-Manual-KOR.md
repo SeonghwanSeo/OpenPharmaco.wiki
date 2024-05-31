@@ -1,6 +1,6 @@
 # OpenPharmaco Manual (한글)
 
-<img src="images/logo.png" alt="OpenPharmaco Logo" height="200">
+<img src="images/logo.png" alt="OpenPharmaco Logo" style="width: 20%; height: auto">
 
 OpenPharmaco은 딥러닝을 통해 완전히 자동화된 단백질 기반 파마코포어 모델링 및 초고속 가상 스크리닝을 수행하는 PharmacoNet의 그래픽 사용자 인터페이스를 지원합니다.
 
@@ -10,13 +10,11 @@ OpenPharmaco을 사용하실 경우, 아래 논문을 인용해주세요:
 
 > Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
 
-논문: https://arxiv.org/abs/2310.00681
+논문: <https://arxiv.org/abs/2310.00681>
 
-소스 코드: https://github.com/SeonghwanSeo/OpenPharmaco
+소스 코드: <https://github.com/SeonghwanSeo/OpenPharmaco>
 
 테스트 환경: Microsoft Window, Mac OS X (Apple Silicon)
-
-
 
 ## 1. 시작
 
@@ -46,11 +44,11 @@ openph
 
 OpenPharmaco을 처음으로 실행시키면 초기 세팅 과정이 수행되며, 필요한 파일들을 다운받습니다. (139 MB)
 
-<img src="images/1_gdrivedownload.png" alt="Google Drive Download" height="300">
+<img src="images/1_gdrivedownload.png" alt="Google Drive Download" style="width: 50%;height: auto">
 
 모든 다운로드를 마치면, 이후 실행에서는 약 2초 정도의 로딩 시간이 소요됩니다.
 
-<img src="images/2_init.png" alt="Initial Screen" height="600">
+<img src="images/2_init.png" alt="Initial Screen" style="width: 80%; height: auto">
 
 ## 2. 단백질-기반 파마코포어 모델링 (Protein-based Pharmacophore Modeling)
 
@@ -64,15 +62,15 @@ OpenPharmaco은 RCSB로부터 단백질 파일을 다운받고, 자동으로 파
 
 Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 시각화할 수 있습니다.
 
-<img src="images/3_protein.png" alt="6OIM structure" height="600">
+<img src="images/3_protein.png" alt="6OIM structure" style="width: 80%; height: auto">
 
 ### 2-2. 파마코포어 모델링
 
 왼쪽 테이블에서 원하는 결합 부위 리간드를 선택하고, `Modeling` 버튼을 눌러 단백질 기반 파마코포어 모델링을 수행합니다.
 
-<img src="images/4_modeling.png" alt="Pharmacophore Modeling" height="600">
+<img src="images/4_modeling.png" alt="Pharmacophore Modeling" style="width: 80%; height: auto">
 
-<img src="images/5_model.png"  alt="Pharmacophore Model" height="600">
+<img src="images/5_model.png"  alt="Pharmacophore Model" style="width: 80%; height: auto">
 
 ### 2-3. 파마코포어 모델 저장하기 (Ctrl-S/Cmd-S)
 
@@ -88,21 +86,19 @@ Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 �
 
 단백질 또는 파마코포어 모델을 닫고 새로운 작업을 하기 위해 `Clear` 버튼을 눌러 세션을 초기화합니다.
 
-<img src="images/6_clear.png"  alt="Clear" height="600">
-
-
+<img src="images/6_clear.png"  alt="Clear" style="width: 80%; height: auto">
 
 ## 3. 초고속 가상스크리닝
 
 파마코포어 모델이 열려있는 상태에서 `Screening` 버튼을 눌러 스크리닝을 수행할 수 있습니다.
 
-<img src="images/7_screening_window.png"  alt="Screening Window" height="600">
+<img src="images/7_screening_window.png"  alt="Screening Window" style="width: 80%; height: auto">
 
 ### 3-1. 화합물 라이브러리 불러오기
 
 `Library` 버튼을 눌러 폴더를 선택하거나 혹은 스크리닝 창으로 드래그앤드롭하면, 폴더 및 하위 폴더 내에 있는 모든 `sdf` 및 `mol2` 파일이 로드됩니다. (각 화합물 파일에는 1개 이상의 컨포머가 포함될 수 있습니다.)
 
-예를 들어, 아래 `library/` 폴더를 선택하는 경우 `a.mol2`, `b.mol2`, `c.mol2`,  `d.sdf`, `d.mol2`, `e.sdf` 파일이 모두 로드됩니다.
+예를 들어, 아래 `library/` 폴더를 선택하는 경우 `a.mol2`, `b.mol2`, `c.mol2`, `d.sdf`, `d.mol2`, `e.sdf` 파일이 모두 로드됩니다.
 
 ```bash
 ├── library/
@@ -117,9 +113,9 @@ Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 �
         └── e.sdf
 ```
 
-아래는 8개의 컨포머를 포함하는 1000개 화합물로 구성된 예제 라이브러리 (https://drive.google.com/file/d/1XCMv97WpfgEccR4xXTGep_PCMMJq3f7t/view?usp=share_link)을 열었을 때의 화면입니다.
+아래는 8개의 컨포머를 포함하는 1000개 화합물로 구성된 예제 라이브러리 (<https://drive.google.com/file/d/1XCMv97WpfgEccR4xXTGep_PCMMJq3f7t/view?usp=share_link)을> 열었을 때의 화면입니다.
 
-<img src="images/8_screening_open_library.png" height="600">
+<img src="images/8_screening_open_library.png" style="width: 80%; height: auto">
 
 이 때, `Advanced` 버튼을 눌러 분자를 파싱하는 규칙을 파일명(`File Name`) 혹은 파일경로(`File Path`) 중 하나로 선택할 수 있습니다. (기본값: `File Name`)
 
@@ -127,7 +123,7 @@ Protein 옆의 화살표를 눌러 chain, stick, line 등 단백질 구조를 �
 
 아래는 파일 경로를 선택하였을 때의 화면입니다.
 
-<img src="images/9_screening_open_library_path.png" height="600">
+<img src="images/9_screening_open_library_path.png" style="width: 80%; height: auto">
 
 ### 3-2. 가중치 설정
 
@@ -137,7 +133,7 @@ OpenPharmaco의 내장 프로그램인 PharmacoNet은 7개의 약리학적 특�
 
 초기값으로 바꾸고 싶은 경우, `Reset All` 버튼을 누릅니다.
 
-<img src="images/10_screening_change_parameter.png" height="600">
+<img src="images/10_screening_change_parameter.png" style="width: 80%; height: auto">
 
 ### 3-3. 가상 스크리닝 수행
 
@@ -145,11 +141,11 @@ OpenPharmaco의 내장 프로그램인 PharmacoNet은 7개의 약리학적 특�
 
 OpenPharmaco은 시스템에 있는 CPU를 자동으로 인식하여 최대값을 지정합니다.
 
-설정 후 `Run`  버튼을 누르면 스크리닝이 진행되고, 가장 높은 점수의 분자부터 나열됩니다.
+설정 후 `Run` 버튼을 누르면 스크리닝이 진행되고, 가장 높은 점수의 분자부터 나열됩니다.
 
-<img src="images/11_screening_running.png" height="600">
+<img src="images/11_screening_running.png" style="width: 80%; height: auto">
 
-<img src="images/12_screening_result.png" height="600">
+<img src="images/12_screening_result.png" style="width: 80%; height: auto">
 
 ### 3-4. 결과 저장
 
@@ -161,23 +157,17 @@ OpenPharmaco은 시스템에 있는 CPU를 자동으로 인식하여 최대값�
 
 다른 라이브러리 혹은 세팅값으로 스크리닝을 수행하고 싶은 경우, `Clear` 버튼을 눌러 세션을 초기화합니다.
 
-
-
 ## 4. 개발
 
 OpenPharmaco은 PyTorch, NumPy, Numba, BioPython, OpenBabel, Open-Source PyMol, PyQt5을 활용하여 개발되었습니다.
 
-
-
 ## 5. 인용
 
-논문: https://arxiv.org/abs/2310.00681
+논문: <https://arxiv.org/abs/2310.00681>
 
 OpenPharmaco을 사용하실 경우, 아래 논문을 인용해주세요:
 
 > Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
-
-
 
 ## 6. 저작권
 
@@ -204,4 +194,3 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-

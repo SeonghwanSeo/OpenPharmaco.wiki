@@ -1,12 +1,12 @@
 # OpenPharmaco Manual (English)
 
-<img src="images/logo.png" alt="OpenPharmaco Logo" height="200">
+<img src="images/logo.png" alt="OpenPharmaco Logo" style="width: 20%; height: auto">
 
-OpenPharmaco powers PharmacoNet's graphical user interface for fully automated protein-based pharmacophore modeling and ultra-fast virtual screening with deep learning.
+OpenPharmaco powers PharmacoNet's graphical user interface for fully automated protein-based pharmacophore modeling and ultra-fast virtual screening.
 
 Development and maintenance: Seonghwan Seo (Laboratory of Prof. Woo Yeon Kim, Department of Chemistry, KAIST)
 
-If you use OpenPharmaco in your work, please cite: 
+If you use OpenPharmaco in your work, please cite:
 > Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
 
 Paper: https://arxiv.org/abs/2310.00681
@@ -14,6 +14,8 @@ Paper: https://arxiv.org/abs/2310.00681
 Source Code: https://github.com/SeonghwanSeo/OpenPharmaco
 
 Tested Environment: Microsoft Window, Mac OS X (Apple Silicon)
+
+Last modified: 2024.05.31 (Version 1.0.0)
 
 
 
@@ -43,13 +45,13 @@ conda activate openph  # (re-activate to load alias)
 openph
 ```
 
-The first time user run OpenPharmaco, it goes through an initial setup process and downloads the necessary files. (139 MB)
+The first time user run OpenPharmaco, it goes through an initial setup process and downloads the necessary files. (139 MB)\
 
-<img src="images/1_gdrivedownload.png" alt="Google Drive Download" height="300" />
+<img src="images/1_gdrivedownload.png" alt="Google Drive Download"  style="width: 50%; height: auto">
 
 Once all downloads have finished, subsequent runs will take about seconds of loading time.
 
-<img src="images/2_init.png" alt="Initial Screen" height="600">
+<img src="images/2_init.png" alt="Initial Screen" style="width: 80%; height: auto">
 
 ## 2. Protein-based Pharmacophore Modeling
 
@@ -63,15 +65,15 @@ If user wants to use a custom protein file, manually enter the protein file (`.p
 
 Tap the button (▸) left to `Protein` in the explorer to visualize the structure, including chains, sticks, and lines.
 
-<img src="images/3_protein.png" alt="6OIM structure" height="600">
+<img src="images/3_protein.png" alt="6OIM structure" style="width: 80%; height: auto">
 
 ### 2-2. Pharmacophore modeling
 
 Select the desired binding site ligand from explorer, and click the `Modeling` to perform protein-based pharmacophore modeling.
 
-<img src="images/4_modeling.png" alt="Pharmacophore Modeling" height="600">
+<img src="images/4_modeling.png" alt="Pharmacophore Modeling" style="width: 80%; height: auto">
 
-<img src="images/5_model.png"  alt="Pharmacophore Model" height="600">
+<img src="images/5_model.png"  alt="Pharmacophore Model" style="width: 80%; height: auto">
 
 ### 2-3. Saving a pharmacophore model (Ctrl-S/Cmd-S)
 
@@ -87,7 +89,7 @@ Before clicking `Open Model File` or shortcut, user needs to initialize the sess
 
 To reset the protein or pharmacophore model, click `Clear` or press `Ctrl-W/Cmd-W`.
 
-<img src="images/6_clear.png"  alt="Clear" height="600">
+<img src="images/6_clear.png"  alt="Clear" style="width: 80%; height: auto">
 
 
 
@@ -95,7 +97,7 @@ To reset the protein or pharmacophore model, click `Clear` or press `Ctrl-W/Cmd-
 
 With the pharmacopore model open, user can perform virtual screening by clicking the `Screening`.
 
-<img src="images/7_screening_window.png" alt="Screening Window" height="600">
+<img src="images/7_screening_window.png" alt="Screening Window" style="width: 80%; height: auto">
 
 
 
@@ -123,15 +125,15 @@ For example, if user select the `library/` folder below, the files `a.mol2`, `b.
 Below is a screenshot when opening an example library of 1,000 compounds containing 8 conformers.
 (Example library: https://drive.google.com/file/d/1XCMv97WpfgEccR4xXTGep_PCMMJq3f7t/view?usp=share_link)
 
-<img src="images/8_screening_open_library.png" alt="Load Library" height="600">
+<img src="images/8_screening_open_library.png" alt="Load Library" style="width: 80%; height: auto">
 
-User can change the file parsing rule by clicking `Advanced` and choose between `File Name` or `File Path.` (Default: `File Name.`)
+User can change the file parsing rule by clicking `Advanced` and choose between `File Name` or `File Path`. (Default: `File Name.`)
 
 For example, `d.sdf` and `d.mol2` above are indistinguishable because they have the same filename, but they are distinguishable with their file paths.
 
 Below is the screenshot when `File Path` is selected.
 
-<img src="images/9_screening_open_library_path.png" alt="Load Library Path" height="600">
+<img src="images/9_screening_open_library_path.png" alt="Load Library Path" style="width: 80%; height: auto">
 
 
 
@@ -144,7 +146,7 @@ User can change the value under `Parameter Setting` via mouse or keyboard, and i
 
 Clicking `Reset All` resets the parameters to the default setting.
 
-<img src="images/10_screening_change_parameter.png" alt="Change Parameter" height="600">
+<img src="images/10_screening_change_parameter.png" alt="Change Parameter" style="width: 80%; height: auto">
 
 
 
@@ -156,9 +158,9 @@ OpenPharmaco automatically recognizes the maximum number of CPUs in system.
 Finally, click `Run` to start virtual screening.
 After screening, the molecules with the highest scores are listed first.
 
-<img src="images/11_screening_running.png" alt="Screening" height="600">
+<img src="images/11_screening_running.png" alt="Screening" style="width: 80%; height: auto">
 
-<img src="images/12_screening_result.png" alt="Result" height="600">
+<img src="images/12_screening_result.png" alt="Result" style="width: 80%; height: auto">
 
 
 
