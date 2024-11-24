@@ -19,11 +19,11 @@ Development and Maintenance: Seonghwan Seo (Laboratory of Prof. Woo Yeon Kim, De
 
 ## Citation
 
-Paper: https://arxiv.org/abs/2310.00681
+Paper: https://doi.org/10.1039/D4SC04854G
 
 If you use OpenPharmaco in your work, please cite: 
 
-> Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
+> Seo, Seonghwan, and Woo Youn Kim. "PharmacoNet: deep learning-guided pharmacophore modeling for ultra-large-scale virtual screening." *Chemical Science* (2024).
 
 
 

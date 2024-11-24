@@ -8,9 +8,9 @@ OpenPharmaco은 딥러닝을 통해 완전히 자동화된 단백질 기반 파�
 
 OpenPharmaco을 사용하실 경우, 아래 논문을 인용해주세요:
 
-> Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
-
-논문: <https://arxiv.org/abs/2310.00681>
+> Seo, Seonghwan, and Woo Youn Kim. "PharmacoNet: deep learning-guided pharmacophore modeling for ultra-large-scale virtual screening." *Chemical Science* (2024).
+>
+> Paper: https://doi.org/10.1039/D4SC04854G
 
 소스 코드: <https://github.com/SeonghwanSeo/OpenPharmaco>
 

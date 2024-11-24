@@ -6,16 +6,17 @@ OpenPharmaco powers PharmacoNet's graphical user interface for fully automated p
 
 Development and maintenance: Seonghwan Seo (Laboratory of Prof. Woo Yeon Kim, Department of Chemistry, KAIST)
 
-If you use OpenPharmaco in your work, please cite:
-> Seo, S., & Kim, W. Y. (2023, December). PharmacoNet: Accelerating Large-Scale Virtual Screening by Deep Pharmacophore Modeling. In NeurIPS 2023 Workshop on New Frontiers of AI for Drug Discovery and Development.
+If you use OpenPharmaco in your work, please cite: 
 
-Paper: https://arxiv.org/abs/2310.00681
+> Seo, Seonghwan, and Woo Youn Kim. "PharmacoNet: deep learning-guided pharmacophore modeling for ultra-large-scale virtual screening." *Chemical Science* (2024).
+
+Paper: https://doi.org/10.1039/D4SC04854G
 
 Source Code: https://github.com/SeonghwanSeo/OpenPharmaco
 
 Tested Environment: Microsoft Window, Mac OS X (Apple Silicon)
 
-Last modified: 2024.05.31 (Version 1.0.0)
+Last modified: 2024.11.24 (Version 1.0.0)
 
 
 
